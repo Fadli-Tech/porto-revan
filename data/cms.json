@@ -1,0 +1,121 @@
+{
+  "settings": {
+    "name": "Eka Revandi",
+    "shortName": "Eka Revandi",
+    "roleTitle": "Software Engineer",
+    "awardBadge": "10+ Production Apps • jurukode.id",
+    "availabilityText": "Open for Fullstack & Frontend Roles",
+    "heroBio": "Final-year Informatics Engineering student building production SaaS & custom web apps with Next.js, TypeScript, and AI-assisted workflows.",
+    "socialProofText": "Trusted by 10+ clients at jurukode.id & 100+ workshop attendees across campus sessions.",
+    "portraitUrl": "/foto-eka-revandi.png",
+    "introGreeting": "Hallo!",
+    "introStatement": "focus is on bridging requirements analysis, database architecture, and clean frontend UX to ship production software that solves real problems",
+    "aboutHeading": "Shipping Real Products",
+    "aboutMutedYear": "since 2024",
+    "aboutBio": "Final-year Informatics Engineering undergraduate at Universitas Pamulang (expected Jul 2027). Experienced in delivering custom web applications for 10+ clients through jurukode.id and leading Crave Service—a three-module production SaaS ERP suite (POS, HRM, EMS). Google Student Ambassador (Top 100 Excellent Impact Award) and active tech educator.",
+    "ctaHeading": "Let's Make It Happen",
+    "ctaSubtext": "Open immediately for Fullstack, Frontend, or Technology Demand Management internships and full-time opportunities. Let's build something impactful together.",
+    "contactEmail": "ekarevandii@gmail.com",
+    "socials": {
+      "x": "https://x.com/caidenrev",
+      "linkedin": "https://linkedin.com/in/caidenrev",
+      "instagram": "https://instagram.com/caidenrev",
+      "github": "https://github.com/caidenrev",
+      "tiktok": "https://tiktok.com/@caidenrev"
+    }
+  },
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "Crave POS",
+      "slug": "crave-pos",
+      "description": "All-in-One Retail & MSME SaaS built with Next.js, TypeScript, PostgreSQL & MySQL. Features stock tracking, low-stock alerts, supplier connect, Excel-formula spreadsheets, and real-time Golang dynamic QRIS payment validation.",
+      "tags": ["SaaS", "Next.js", "PostgreSQL"],
+      "thumbnailUrl": "",
+      "livePreviewUrl": "https://pos.craveservices.my.id",
+      "featuredInCollage": true,
+      "year": "2026",
+      "client": "Crave Service (Production)",
+      "accentColor": "#2563EB"
+    },
+    {
+      "id": "proj-2",
+      "title": "Crave HRM",
+      "slug": "crave-hrm",
+      "description": "HRIS & Geofenced Attendance SaaS built with Laravel, PHP, React, Next.js & PostgreSQL. Auto-validates employee check-ins within a 100m office radius with HR monitoring, PPh tax, and payroll workflows.",
+      "tags": ["HRIS", "Laravel", "Next.js"],
+      "thumbnailUrl": "",
+      "livePreviewUrl": "https://hrm.craveservices.my.id",
+      "featuredInCollage": true,
+      "year": "2026",
+      "client": "Crave Service (Production)",
+      "accentColor": "#65A30D"
+    },
+    {
+      "id": "proj-3",
+      "title": "Velox Studio",
+      "slug": "velox-studio",
+      "description": "Modern digital product studio & agency web platform built with Next.js, TypeScript, and interactive motion design.",
+      "tags": ["Studio", "Next.js", "Motion"],
+      "thumbnailUrl": "",
+      "livePreviewUrl": "https://velox-studio-dev.vercel.app/",
+      "featuredInCollage": true,
+      "year": "2026",
+      "client": "Velox Studio",
+      "accentColor": "#EA580C"
+    },
+    {
+      "id": "proj-4",
+      "title": "jurukode.id",
+      "slug": "jurukode",
+      "description": "Custom web development studio & client delivery platform. Built 10+ production web applications using Next.js, TypeScript, PostgreSQL, and AI-assisted development workflows.",
+      "tags": ["Agency", "Next.js", "PostgreSQL"],
+      "thumbnailUrl": "",
+      "livePreviewUrl": "https://jurukode.vercel.app",
+      "featuredInCollage": true,
+      "year": "2026",
+      "client": "jurukode.id",
+      "accentColor": "#0D9488"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "exp-1",
+      "role": "Founder & Freelance Fullstack Developer",
+      "company": "jurukode.id",
+      "period": "Oct 2026 → Now"
+    },
+    {
+      "id": "exp-2",
+      "role": "System Analyst & UI/UX Designer",
+      "company": "National GSA Portal",
+      "period": "Mar → Apr 2026"
+    },
+    {
+      "id": "exp-3",
+      "role": "Google Student Ambassador",
+      "company": "Universitas Pamulang",
+      "period": "Sep 2025 → Feb 2026"
+    },
+    {
+      "id": "exp-4",
+      "role": "Active Member & Tech Educator",
+      "company": "GDG / AWSUG / TikTok (9.2K+)",
+      "period": "Feb 2024 → Now"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "quote": "Working with Eka was seamless from start to finish. He understood our goals quickly, asked the right questions, and delivered a design system that scaled perfectly with our growing modern SaaS app.",
+      "author": "Daniel Reed",
+      "role": "Founder of NovaLabs"
+    },
+    {
+      "id": "test-2",
+      "quote": "Eka brought our product vision to life with incredible attention to detail. His ability to balance business needs with user empathy made our platform not just beautiful — but genuinely useful.",
+      "author": "Sarah Nguyen",
+      "role": "Product Manager at FlowSync"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 256" width="920" height="256" role="img" aria-labelledby="title-jk-h">
+  <title id="title-jk-h">JuruKode Horizontal Lockup</title>
+  <g id="symbol" transform="translate(8,0)">
+    <path fill="#111827" d="M 88 38 H 124 V 170 A 50 50 0 0 1 24 170 V 154 H 60 V 170 A 14 14 0 0 0 88 170 V 38 Z" />
+    <path fill="#145CF2" d="M 140 128 L 192 38 H 232 L 180 128 L 232 218 H 192 L 140 128 Z" />
+  </g>
+  <g id="wordmark">
+    <!-- Display type (Plus Jakarta Sans): convert to vector outlines in print/packaging masters -->
+    <text x="288" y="166" fill="#111827" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="118" font-weight="700" letter-spacing="-4">Juru<tspan font-weight="500" fill="#145CF2">Kode</tspan></text>
+  </g>
+</svg>
