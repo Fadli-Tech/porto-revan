@@ -48,7 +48,7 @@ export function ProjectDetailClient({
       : "w-[390px] max-w-full";
 
   return (
-    <div className="min-h-screen bg-[#F5F5F4] text-[#141414]">
+    <div className="min-h-screen bg-[#F5F5F4] text-[#141414] overflow-x-clip">
       {/* Top Bar */}
       <header className="max-w-6xl mx-auto px-5 sm:px-8 pt-6 pb-4 flex items-center justify-between">
         <button

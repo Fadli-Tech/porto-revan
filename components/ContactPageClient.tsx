@@ -95,7 +95,7 @@ export function ContactPageClient({ data }: { data: CmsData }) {
   return (
     <div
       ref={rootRef}
-      className="relative min-h-screen bg-[#F5F5F4] text-[#141414]"
+      className="relative min-h-screen bg-[#F5F5F4] text-[#141414] overflow-x-clip"
     >
       {/* Top Ambient Lime Glow (spans behind transparent navbar without clipping) */}
       <div

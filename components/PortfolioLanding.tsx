@@ -639,7 +639,7 @@ export function PortfolioLanding({ initialData }: PortfolioLandingProps) {
   const introWords = settings.introStatement.split(" ");
 
   return (
-    <div ref={rootRef} className="relative min-h-screen bg-[#F5F5F4] text-[#141414]">
+    <div ref={rootRef} className="relative min-h-screen bg-[#F5F5F4] text-[#141414] overflow-x-clip">
       {/* Dennis Snellenberg-Style Navbar + Floating Menu + Curved Drawer */}
       <DennisNavbar
         brandName={settings.shortName}
@@ -1018,7 +1018,7 @@ export function PortfolioLanding({ initialData }: PortfolioLandingProps) {
       {/* SECTION 5: PROCESS ("Here's how it works") */}
       <section
         id="process"
-        className="process-section relative max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24"
+        className="process-section relative max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24 overflow-x-clip"
       >
         <div className="text-center mb-12 sm:mb-16">
           <div className="font-serif italic text-base text-neutral-500 mb-1">
@@ -1158,7 +1158,7 @@ export function PortfolioLanding({ initialData }: PortfolioLandingProps) {
       {/* SECTION 7: SELECTED WORKS */}
       <section
         id="works"
-        className="relative max-w-6xl mx-auto px-5 sm:px-8 py-12 sm:py-20"
+        className="relative max-w-6xl mx-auto px-5 sm:px-8 py-12 sm:py-20 overflow-x-clip"
       >
         <div className="text-center mb-12">
           <div className="font-serif italic text-base text-neutral-500 mb-1">

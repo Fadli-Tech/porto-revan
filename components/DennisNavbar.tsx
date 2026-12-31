@@ -227,7 +227,7 @@ export function DennisNavbar({ brandName, onOpenContact }: DennisNavbarProps) {
 
       {/* Dual-Layer Elastic Jelly Slide-Out Drawer (no dark backdrop, no fade) */}
       <div
-        className={`fixed inset-0 z-50 bg-transparent ${
+        className={`fixed inset-0 z-50 bg-transparent overflow-hidden ${
           drawerOpen ? "pointer-events-auto" : "pointer-events-none"
         }`}
         onClick={closeDrawer}
