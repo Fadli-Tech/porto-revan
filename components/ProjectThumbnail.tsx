@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React from "react";
 import type { ProjectItem } from "@/lib/cms-types";
 
 interface ProjectThumbnailProps {
@@ -9,37 +9,6 @@ interface ProjectThumbnailProps {
 }
 
 export function ProjectThumbnail({ project, compact = false }: ProjectThumbnailProps) {
-  const containerRef = useRef<HTMLDivElement>(null);
-  const [inView, setInView] = useState(false);
-
-  const hasValidLiveUrl =
-    !project.thumbnailUrl &&
-    Boolean(project.livePreviewUrl) &&
-    project.livePreviewUrl !== "https://example.com" &&
-    (project.livePreviewUrl.startsWith("http://") ||
-      project.livePreviewUrl.startsWith("https://") ||
-      project.livePreviewUrl.startsWith("/"));
-
-  useEffect(() => {
-    if (!hasValidLiveUrl) return;
-    const el = containerRef.current;
-    if (!el || typeof IntersectionObserver === "undefined") {
-      setInView(true);
-      return;
-    }
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries[0]?.isIntersecting) {
-          setInView(true);
-          observer.disconnect();
-        }
-      },
-      { rootMargin: "200px" }
-    );
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [hasValidLiveUrl]);
-
   if (project.thumbnailUrl) {
     return (
       <img
@@ -49,34 +18,6 @@ export function ProjectThumbnail({ project, compact = false }: ProjectThumbnailP
         decoding="async"
         className="w-full h-full object-cover object-top"
       />
-    );
-  }
-
-  if (hasValidLiveUrl) {
-    return (
-      <div
-        ref={containerRef}
-        className="relative w-full h-full overflow-hidden bg-white select-none"
-      >
-        {inView ? (
-          <iframe
-            src={project.livePreviewUrl}
-            title={`${project.title} preview`}
-            loading="lazy"
-            tabIndex={-1}
-            sandbox="allow-scripts allow-same-origin"
-            className={
-              compact
-                ? "w-[166.67%] h-[166.67%] origin-top-left scale-[0.6] border-0 bg-white pointer-events-none"
-                : "w-[250%] h-[250%] origin-top-left scale-[0.4] border-0 bg-white pointer-events-none"
-            }
-          />
-        ) : (
-          <div className="w-full h-full bg-[#FAFAF9] flex items-center justify-center text-[10px] text-neutral-400">
-            {project.title}
-          </div>
-        )}
-      </div>
     );
   }
 
