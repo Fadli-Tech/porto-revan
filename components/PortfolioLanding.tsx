@@ -1033,7 +1033,7 @@ export function PortfolioLanding({ initialData }: PortfolioLandingProps) {
           {/* Ambient Lime Glow behind cards */}
           <div
             aria-hidden="true"
-            className="process-glow pointer-events-none absolute inset-x-4 top-2 bottom-2 md:-inset-x-28 md:-inset-y-24 opacity-60"
+            className="process-glow pointer-events-none absolute -inset-x-6 -inset-y-10 md:-inset-x-28 md:-inset-y-24 opacity-60"
             style={{
               background:
                 "radial-gradient(ellipse 68% 66% at 50% 50%, rgba(152,248,59,0.72) 0%, rgba(152,248,59,0.32) 40%, rgba(152,248,59,0) 72%)",
@@ -1173,10 +1173,10 @@ export function PortfolioLanding({ initialData }: PortfolioLandingProps) {
           {/* Soft Lime Glow Behind Works */}
           <div
             aria-hidden="true"
-            className="works-glow pointer-events-none absolute inset-x-12 top-24 bottom-24 rounded-full opacity-35"
+            className="works-glow pointer-events-none absolute -inset-x-8 -inset-y-12 md:-inset-x-20 md:-inset-y-16 opacity-45"
             style={{
               background:
-                "radial-gradient(circle, rgba(152,248,59,0.5) 0%, rgba(152,248,59,0) 70%)",
+                "radial-gradient(ellipse 68% 62% at 50% 50%, rgba(152,248,59,0.55) 0%, rgba(152,248,59,0.22) 40%, rgba(152,248,59,0) 72%)",
             }}
           />
 
