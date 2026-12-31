@@ -10,9 +10,14 @@ interface ProjectThumbnailProps {
 
 export function ProjectThumbnail({ project, compact = false }: ProjectThumbnailProps) {
   if (project.thumbnailUrl) {
+    const src =
+      compact && project.thumbnailUrl.startsWith("/previews/") && project.thumbnailUrl.endsWith(".png")
+        ? project.thumbnailUrl.replace(/\.png$/, "-mobile.png")
+        : project.thumbnailUrl;
+
     return (
       <img
-        src={project.thumbnailUrl}
+        src={src}
         alt={project.title}
         loading="lazy"
         decoding="async"

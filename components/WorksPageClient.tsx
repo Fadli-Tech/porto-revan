@@ -160,10 +160,6 @@ export function WorksPageClient({ data }: { data: CmsData }) {
             <span className="font-serif italic font-normal">products</span> that
             scale.
           </h1>
-          <p className="works-hero-stagger mt-4 text-sm sm:text-base text-neutral-600 max-w-xl leading-relaxed">
-            Kumpulan proyek SaaS produksi, platform web, dan arsitektur sistem
-            yang dibangun dengan Next.js, TypeScript, Laravel, dan PostgreSQL.
-          </p>
         </div>
 
         {/* Filter Bar */}
